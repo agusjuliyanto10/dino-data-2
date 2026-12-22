@@ -1,0 +1,20 @@
+{
+  "title": "S03E08 - License to Parent",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Dinosaurs.S03E08 License to Parent.mp4",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "Dinosaurs.S03E08 License to Parent.vtt",
+      "cues": 454,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-22T07:26:12Z"
+}
