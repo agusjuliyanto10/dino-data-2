@@ -1,0 +1,20 @@
+{
+  "title": "S03E09 - Charlene's Flat World",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Dinosaurs.S03E09 Charlene's Flat World.mp4",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "Dinosaurs.S03E09 Charlene's Flat World.vtt",
+      "cues": 456,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-22T07:27:49Z"
+}
